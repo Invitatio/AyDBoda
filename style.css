@@ -1,0 +1,362 @@
+/* ==============================
+    ESTILOS GENERALES
+    ============================== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Playfair Display', serif;
+  background-color: #fafafa; /* fondo blanco cálido */
+  color: #3a4a34; /* verde oliva elegante */
+  text-align: center;
+}
+.portada {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: flex-end; /* contenido abajo */
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+
+  /* Imagen de fondo */
+  background-image: url('portada2.jpeg.png'); /* reemplaza con tu foto */
+  background-size: cover;       /* ocupa todo el espacio */
+  background-position: center;  /* centra la imagen */
+  background-repeat: no-repeat;
+}
+
+/* Overlay para resaltar texto */
+.portada::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.25); /* un poco de sombra */
+  z-index: 1;
+}
+
+/* Contenido sobre la imagen */
+.portada__contenido {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 5rem; /* bajamos un poco más los nombres */
+  color: #fff; 
+  text-align: center;
+}
+
+/* Ajuste de frase */
+.portada__frase {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  font-weight: 400;
+}
+
+/* Nombres más pequeños y bajados */
+.portada__nombres {
+  font-size: 1.5rem; /* un poco más pequeño */
+  font-weight: 600;
+  margin: 0.2rem 0 0.8rem 0; /* más cerca del bottom */
+  color: #fff;
+}
+
+.portada__nombres .amp {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* Fecha */
+.portada__fecha {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0.3rem 0;
+  color: #fff;
+}
+
+/* Responsive: aún más pequeño en celulares */
+@media screen and (max-width: 480px) {
+  .portada__nombres {
+    font-size: 1.3rem;
+  }
+
+  .portada__nombres .amp {
+    font-size: 1.1rem;
+  }
+
+  .portada__frase,
+  .portada__fecha {
+    font-size: 0.85rem;
+  }
+
+  .portada__contenido {
+    margin-bottom: 4rem; /* ajusta un poco más en móviles */
+  }
+}
+
+/* Títulos y subtítulos con los colores que pediste */
+.titulo-dorado {
+  color: #c9b17f; /* Dorado elegante */
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.subtitulo-verde {
+  color: #93A76C; /* Verde pastel */
+  font-weight: 600;
+}
+
+/* Contenedor de cada sección */
+.seccion {
+  padding: 3rem 1rem;
+}
+
+.seccion-evento {
+  padding: 1rem 0;
+}
+
+/* Línea divisoria */
+hr {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(193, 169, 126, 0.75), rgba(0, 0, 0, 0));
+  width: 50%;
+  margin: 2rem auto;
+}
+
+/* Estilos para el texto bíblico */
+.texto-biblico {
+  margin-top: 2rem;
+}
+
+.texto-biblico-principal {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.texto-biblico-referencia {
+  font-size: 0.9rem;
+  color: #93A76C;
+  text-transform: uppercase;
+}
+
+
+/* ==============================
+    PORTADA
+    ============================== */
+.portada {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+/* Flores */
+.flor {
+  position: absolute;
+  width: 200px;
+  opacity: 0.95;
+}
+
+.flor--top {
+  top: 0;
+  right: 0;
+}
+
+.flor--bottom {
+  bottom: 0;
+  left: 0;
+}
+
+
+/* Contenido */
+.portada__contenido {
+  z-index: 2;
+}
+
+.portada__frase {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 400;
+}
+
+.portada__nombres {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin: 0.5rem 0 1.5rem 0;
+  color: #93A76C;
+}
+
+.portada__nombres .amp {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin: 0.5rem 0;
+}
+
+/* Fecha con corazón */
+.portada__fecha {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.fecha-dia {
+  position: relative;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #93A76C;
+  margin: 0 0.3rem;
+  z-index: 2;
+}
+
+
+
+/* Texto final */
+.portada__texto {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.5;
+  margin-top: 1rem;
+}
+
+
+
+/* Enlaces estilo boda */
+a {
+  color: #93A76C; /* Verde oliva como el resto */
+  text-decoration: none; /* Quita la línea */
+  font-weight: bold; /* Para que se vea elegante */
+}
+
+a:hover {
+  color: #718054; /* Verde un poco más oscuro al pasar el mouse */
+  text-decoration: underline; /* Opcional: subrayado solo al pasar */
+}
+
+/* Secciones generales */
+.section-boda {
+  position: relative;
+  padding: 60px 20px;
+  margin-bottom: 50px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Contenedor de flores */
+.flowers-section {
+  position: absolute;
+  width: 100%;
+  pointer-events: none; /* que no tapen clics */
+}
+
+.flowers-section img {
+  position: absolute;
+  max-width: 150px;
+  opacity: 0.9;
+}
+
+/* Esquinas superiores */
+.flowers-section.top {
+  top: -30px;
+}
+
+.flowers-section.top .left {
+  left: -10px;
+}
+
+.flowers-section.top .right {
+  right: -10px;
+  transform: scaleX(-1);
+}
+
+/* Esquinas inferiores */
+.flowers-section.bottom {
+  bottom: -30px;
+}
+
+.flowers-section.bottom .left {
+  left: -10px;
+}
+
+.flowers-section.bottom .right {
+  right: -10px;
+  transform: scaleX(-1);
+}
+
+
+/* ==============================
+    BOTONES Y CONFIRMACIÓN
+    ============================== */
+.btn-whatsapp {
+  background-color: #93A76C; /* Color de WhatsApp */
+  color: white;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.no-asistir {
+  background-color: #93A76C; /* Color rojo para "No asistir" */
+}
+
+/* Flores decorativas inferiores */
+.flowers-bottom {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.flowers-bottom img {
+  max-width: 250px; /* Ajusta el tamaño de las flores */
+  opacity: 0.9;     /* Un poco translúcidas para no robar protagonismo */
+}
+/* ==============================
+    FOTOS DE SECCIONES
+   ============================== */
+.foto-seccion {
+  display: block;
+  margin: 20px auto;      /* centra la imagen */
+  max-width: 300px;       /* tamaño máximo uniforme */
+  width: 90%;             /* se adapta a pantallas pequeñas */
+  border-radius: 20px;    /* redondeado cuadrado elegante */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* sombra suave */
+  object-fit: cover;      /* mantiene proporción recortando bordes si hace falta */
+}
+
+
+/* ==============================
+    PIE DE PÁGINA
+    ============================== */
+.footer {
+  padding: 2rem 1rem;
+  background-color: #b4b4b428;
+  color: #93A76C;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
